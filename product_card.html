@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Card</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f7f3f0;;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      width: 320px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      position: relative;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: #d84315;
+      color: #fff;
+      padding: 5px 10px;
+      font-size: 12px;
+      border-radius: 5px;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.05);
+    }
+
+    .info {
+      padding: 15px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .tag {
+      background-color: lavenderblush;
+      color: cornflowerblue;
+      font-size: 15px;
+      font-style: italic;
+      padding: 5px;
+      border-radius: 5px;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 20px;
+      color: #4e342e;
+      font-weight: bold;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: gray;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .fragrance-notes {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .btn {
+      width: 100%;
+      background-color: darkorchid;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: fuchsia;
+      transform: scale(1.05);
+    }
+
+    .delivery {
+      font-size: 12px;
+      color: #777;
+      margin-top: 8px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="badge">15% OFF</div>
+    <img src="https://img.freepik.com/premium-photo/lavender-scented-candles_1234738-96953.jpg" alt="Scented Candle">
+
+    <div class="info">
+      <h2>Lavender Aromatherapy Candle</h2>
+      <span class="tag">Best Seller</span>
+      <p>Hand-poured soy wax candle with calming aroma for stress relief and home ambiance.</p>
+      <div class="price">₹349</div>
+      <div class="old-price">₹399</div>
+
+      <div class="fragrance-notes">
+        <b>Lavender | Vanilla | Sandalwood</b>
+      </div>
+
+      <button class="btn">Add to Cart</button>
+      <div class="delivery">Free Delivery Available</div>
+    </div>
+  </div>
+</body>
+
+</html>
